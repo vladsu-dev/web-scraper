@@ -1,5 +1,7 @@
 # Web Scraper
 
+[![Tests](https://github.com/vladsu-dev/web-scraper/actions/workflows/tests.yml/badge.svg)](https://github.com/vladsu-dev/web-scraper/actions/workflows/tests.yml)
+
 Консольный скрапер на Python, который собирает описания книг с рейтингом **Five stars** из каталога [books.toscrape.com](http://books.toscrape.com/).
 
 ## Что делает
@@ -57,3 +59,7 @@ python -m unittest discover -s tests -v
 - разделять сетевую часть и чистые функции, чтобы их было легко тестировать.
 
 Проект выполнен в рамках курса **Python Developer** на [Hyperskill](https://hyperskill.org/).
+
+## Лицензия
+
+[MIT](LICENSE) © 2026 Vladislav Subarev.
